@@ -1,0 +1,80 @@
+{
+  "ir_ambulance": [
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4TZgPous28aa4cp0VvuskwLjjzaVYRRzCrQGDSGMD2w&s",
+      "full": "https://cdn-mef.meforum.org/dims4/default/adfe0f5/2147483647/strip/true/crop/1671x941+0+0/resize/1000x563!/brightness/7x0/quality/90/?url=https%3A%2F%2Fcdn-mef.meforum.org%2F4c%2F77%2F540704d74af79de02132f5f8e284%2Firan-ambulance-soldeirs.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNHTPPiY8w3oN96dcH707dVlrWAlp1EdHQOzz15M1h1A&s=10",
+      "full": "https://gdb.rferl.org/29f87303-a222-4f44-8848-63bb91e423d3_w1200_r1.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXAktBb7g2wa82mH6-GY1hREIWsiMS52mL4xmYcjLN4Q&s=10",
+      "full": "https://c8.alamy.com/comp/BK5NPM/ambulance-in-esfahan-iran-BK5NPM.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_rNcod2yeCFTxn7YLT7T7t1cnK3bHF6pP3s_p9FpsSg&s=10",
+      "full": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2019/08/21/15/gettyimages-632169820-0.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAhguiAWoHznnCqTqlhcTbG4mxH1tPgB982BxNA-n0Lw&s=10",
+      "full": "https://thumbs.dreamstime.com/b/ambulance-iranian-emergency-medical-services-ems-outside-imam-reza-shrine-complex-which-contein-mausoleum-imam-reza-44029391.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZxIe3wgud35DSCKWM66O9xHD_thI37U3ABsmpYfbOg&s=10",
+      "full": "https://www.shutterstock.com/editorial/image-editorial/M3T6A907NbTdEf56NTg3MzA=/man-walks-past-private-ambulance-tehran-iran-1500w-10369286g.jpg"
+    }
+  ],
+  "ir_fire": [
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS71Q67XuXNqY40d513p5VpBgQziTZPufsyWHlFR4urzw&s=10",
+      "full": "https://media.licdn.com/dms/image/v2/C561BAQHLnPmfMdCDNg/company-background_10000/company-background_10000/0/1584365944207?e=2147483647&v=beta&t=J5As1NdnsZmu75tKMVOENEuYySTMyW9uIaEQe4rWfow"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4o0Ip6O9AfVUhCSfItJkyBNdJCDD4DHg2MIPBox8OZw&s=10",
+      "full": "https://thumbs.dreamstime.com/b/fire-fighting-vehicle-open-air-museum-old-engine-trucks-tabriz-station-model-iran-190330545.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgWwdk9n7ks8TkZwcPNf3GidRKM6BMxEipKc1X8mAF4g&s=10",
+      "full": "https://s3-eu-west-1.amazonaws.com/fire-engine-photos.com/38321.jpg?r=74576"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC88fJ9SG5XNzKzSbs_bUUOSxUIhJYV6ajAa-VeQcD7Q&s=10",
+      "full": "https://c8.alamy.com/comp/AFCAYN/fire-engine-in-iran-AFCAYN.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQQyQNr6jViVUIWIZ5Vf7saUbUJvmA8BMFtMm6p_uRkw&s=10",
+      "full": "https://i.ytimg.com/vi/Elnfyfu_n6U/maxresdefault.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm9TnDmdU8nARpvBE-m_lsKzUm2YjtTynmdGD3IJPUUg&s=10",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/1/16/Iran_3fire_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    }
+  ],
+  "ir_police": [
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf4htBHMBzOx0Mhjwmk0hI_-HhoDdvYjP5I9RI0ccXfg&s=10",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/2/26/Police_car_of_Iran.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-ptP6QWZKHw-BAbail8NmRr4bsqjH4vRqRNCA59tdHg&s=10",
+      "full": "https://thumbs.dreamstime.com/z/iranian-police-car-parked-near-police-station-naqsh-e-jahan-square-isfahan-iran-november-iranian-police-car-186362308.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2ci83hRl3Aay9wuJzlmE5m0awGnFs-qKkx4Jo4C9tVA&s=10",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Cars_Tehran_Police_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf6NR4sWECSXwTVFZ-knBguliLpTnJVvDVJ49BJo0Uvg&s=10",
+      "full": "https://newsmedia.tasnimmedia.com/Tasnim/Uploaded/Image/1397/07/17/1397071714313786615615184.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElgb829GXQFJwVy4TkX1YgEM7oItoc4zK_QKzoPZizw&s=10",
+      "full": "https://www.ikcopress.ir/api/files/lg/4a460e8e-1653-486b-980e-0de2bf347718.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU7wBHWgABk1M4dbefkHUKcNzhEsMM1duqheDsllUHkA&s=10",
+      "full": "https://www.shutterstock.com/shutterstock/photos/1754259317/display_1500/stock-photo-tehran-iran-iranian-police-car-in-the-street-of-tehran-1754259317.jpg"
+    }
+  ]
+}
