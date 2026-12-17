@@ -1,0 +1,80 @@
+{
+  "lv_ambulance": [
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV5K07-f6g0m7D94Ko23kbecwikntP6_psmC_5DZsJZQ&s=10",
+      "full": "https://static.lsm.lv/media/2024/02/large/1/n3un.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWWZVrawNJZh-XOYSt0mwg8kgO5hkRVloq9Oe6HatPqg&s=10",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Emergency_medical_ambulance_mobil_Latvia.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNbNq4iBsh-5FL5P8-X9gFUM_u-VntZ29FVVUsfEDERQ&s=10",
+      "full": "https://thumbs.dreamstime.com/b/yellow-emergency-ambulance-city-street-riga-latvia-riga-september-yellow-emergency-ambulance-city-street-riga-257167308.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkCYgpK-wfR3DFYs1UetPGG39YTpGD4Gbwvenl7M0eTQ&s=10",
+      "full": "https://static.lsm.lv/media/2024/02/large/1/n3uv.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYjwBo6nj2eAtaEptQRjjalWbW1JFg2nWFY-6aImV7HA&s=10",
+      "full": "https://static.lsm.lv/media/2021/08/large/1/fzp2.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5MuQ4-CBM9LMHP4OdXk_n0eBc1bFd3QODLV505VpwTw&s=10",
+      "full": "https://i.ytimg.com/vi/7oFTHRmBxdA/maxresdefault.jpg"
+    }
+  ],
+  "lv_fire": [
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWllTrkcbA_V2ECpUmF07WbczTKN7cOrxYBBSG8-Pmcg&s=10",
+      "full": "https://static.lsm.lv/media/2024/03/large/1/n9tg.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5DlpeXhgezfMpF1M42eXocNlJpWUDFsrzaiPuL00DJQ&s=10",
+      "full": "https://i.ytimg.com/vi/keMSsqbKJwo/maxresdefault.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToUUWaupeb9mtCQ5XyKzP-kmBDgXiwSoqxAbaeaTSEoA&s=10",
+      "full": "https://www.firedos.de/files/en/262/tankloeschfahrzeug_firedos_lettland1.png?26713"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs9H05Ye3Inp7ZS4GHw8XPzbYxo4XzipC-qjmWi6BlMA&s=10",
+      "full": "https://api.army.mil/e2/c/-images/2010/07/29/81550/army.mil-81550-2010-07-29-100736.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxQX63JXmCxa2QPONZxRcKiekCVyoYnqxM0l4sU4xvaw&s=10",
+      "full": "https://static.lsm.lv/media/2024/03/large/1/n9td.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUUekgitj0L2he5_rNNvoLCENeKpPBeKx8KWrmqFDNcA&s=10",
+      "full": "https://unn.ua/_next/image?url=https%3A%2F%2Funn.ua%2Fimg%2F2025%2F08%2F10%2F1754837997-3561-large.webp&w=720&q=75"
+    }
+  ],
+  "lv_police": [
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCb-aMkaQKg3bTFbesTWMVgZnsE5YId3Rm4j6gJop-tA&s=10",
+      "full": "https://static.lsm.lv/media/2024/01/large/5/mxne.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWqryHN6NdywkpW8lNsNqo_kSzXXoQX7id9W6IdDpw4g&s=10",
+      "full": "https://static.lsm.lv/media/2022/11/large/4/jgvz.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqlIvyKqWjLp2F1IDNRRZsa1aiIgQpEdCTPhaa_doOYw&s=10",
+      "full": "https://thumbs.dreamstime.com/b/car-latvian-police-policija-riga-latvia-june-255157562.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUa66D1tXsF82SgVESxHcKMxntDqF5Xcz2wDJim6VKNg&s=10",
+      "full": "https://external-preview.redd.it/latvian-police-has-presented-the-new-police-car-livery-what-v0-zbtXmSrrVyWeEt5_fdZocCSqF93ZRcct7Khduh21Tho.png?auto=webp&s=98dc1e16361c7ac3c25da22f3bb2c185041bb9c2"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWv_np7rbIUYLh7ldZ0-CGxGhk4zXhDr3D8dHORTwC8w&s=10",
+      "full": "https://www.shutterstock.com/shutterstock/photos/1451597183/display_1500/stock-photo-riga-latvia-july-latvian-police-car-in-the-city-center-1451597183.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3dRoffraStIQUtSVUXbNyqNkG7nqfsOOX2ygrsSxIeA&s=10",
+      "full": "https://static.lsm.lv/media/2024/01/large/1/mxnc.jpg"
+    }
+  ]
+}
