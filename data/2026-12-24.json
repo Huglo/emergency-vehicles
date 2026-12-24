@@ -1,0 +1,80 @@
+{
+  "lu_ambulance": [
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5oymWO72oHT6eHkbDV84pQkEFFHpIEVbz8UTVrUpxmQ&s=10",
+      "full": "https://hmp-websites.s3.amazonaws.com/hmp_ln/inline-images/1%20Luxembourg.jpeg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuonhRDfk3OFXrzV_bn3xh-OEzq9__YrLEjbX09I5YTQ&s=10",
+      "full": "https://hmp-websites.s3.amazonaws.com/hmp_ln/2023-07/3%20Luxembourg.jpeg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XSmPsp6-ET4JwZqehuENAFyo4dFzrjUA6MqIKgKPKQ&s=10",
+      "full": "https://www.was-vehicles.com/fileadmin/_processed_/8/f/csm_WAS_CGDIS_Lux_1_b9c580cf12.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4vxA3ps0qIRSCdZKu4n0B2fSp4d41OjohErvnizp_LQ&s=10",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Luxembourg%2C_ambulance_CGDIS_-_CNIS_%28106%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcvDaHw3EO0j-Wzfli6Irnb6lVxuQ_mE9Ofxg8O2GC6A&s=10",
+      "full": "https://www.croix-rouge.lu/wp-content/uploads/2019/12/img_ambulances_2_710px-520x286-1.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTejMcISKRl2Lkwf_uzOf8fXNjiFJWFmTvbLD1CFBmBQ&s=10",
+      "full": "https://bliksund.com/hs-fs/hubfs/Images/Blog/lux%202.png?width=966&height=540&name=lux%202.png"
+    }
+  ],
+  "lu_fire": [
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ94Gci7eV8gXC9o2Ht6o-iOQXl1RuHjdLHN43PUtogQ&s=10",
+      "full": "https://i.ytimg.com/vi/PBN52diw0Ig/maxresdefault.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWBAzwOenA1Sf1KM4yP2Ep8Bh8IursZ8LPWNsTXGdzQ&s=10",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/9/93/Luxembourg-Esch_Lallange-Firebrigade_truck-08ASD.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_hW92qOT91uOWDseJ76O3vippK4a6erL0Z6i3khHVuQ&s=10",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Luxembourg-Esch_Lallange-Firebrigade_truck-05ASD.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0jB8fAFytCcaAa70iRSXoNbRII9bxxer6W1J2pau2Ng&s=10",
+      "full": "https://thumbs.dreamstime.com/b/fire-truck-national-day-parade-luxembourg-luxembourg-june-fire-truck-luxembourg-250445475.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe7aFeD2qhFjOUpnl5oaRfvMUEYBoEse_PGPpvcubStQ&s=10",
+      "full": "https://i.ytimg.com/vi/KBd6Qz5YdsU/sddefault.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIpCpHKPmxLKi7752UK3dJVJBnHY-s4iM1vw_OtqyDfg&s=10",
+      "full": "https://static-prod.rtl.lu/34/4b/0e4331e63c630d2ade65e6a6c8b2/d71e19dd9943721ba576b0351c1e683f.jpg"
+    }
+  ],
+  "lu_police": [
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj8dDZYXEziBH_eIRpCg_D-JL_-isNfkJ7SofuTxv1Sw&s=10",
+      "full": "https://www.flotauto.com/wp-content/uploads/2026/04/bilia-police-grand-ducale.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA0jnLbjIi4Vv4KRnhxDsXdjGTITKep-pZAe4OcD_csQ&s=10",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/1/17/Luxembourg%2C_police_car_11-2017_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKHe5OokVHcaeVBGTmPOWV9QL9zeOlreBayrYcSA_hpw&s=10",
+      "full": "https://img.virgule.lu/public/luxembourg/amlz7f-bilia-13.jpg/alternates/WIDTH_1440/Bilia-13.jpg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1ZxyIe6qO4T-_bfRuw1bx0yWi5O5ZkT6cix6d576QqQ&s=10",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Luxembourg_Stolzembourg_Police_Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZWr77NENOrQfDu-AWkyfPWRYMSA9ZSktzJfdOUt1jqA&s=10",
+      "full": "https://static-prod.rtl.lu/a2/ed/b04548e293c53c26388a5555f7da/0a4856df8921f74dc70586e13e736417.jpeg"
+    },
+    {
+      "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK605ujBhV3OAdYndcn8K3dFhCa4OieDWwbf85QfJnjA&s=10",
+      "full": "https://img.virgule.lu/public/luxembourg/2v1d2-bilia-2.jpg/alternates/WIDTH_1440/Bilia-2.jpg"
+    }
+  ]
+}
